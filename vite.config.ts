@@ -201,7 +201,7 @@ export default defineConfig({
       sourcemapExcludeSources: true
     },
     failOnWarn: isAgent || 'ci-only',
-    suppressWarnings: 'TypeScript 7.0 does not yet have a stable API and is experimental.',
+    suppressWarnings: 'TypeScript Go is experimental. Some options will be unavailable.',
     treeshake: {
       moduleSideEffects: false,
       propertyReadSideEffects: false,
@@ -220,7 +220,7 @@ export default defineConfig({
       }
     },
     dts: {
-      build: true,
+      tsc: { build: true },
       tsconfig: './tsconfig.src.json',
       // lets editors go to the definitions in `src` instead of `lib/index.d.ts`
       sourcemap: true,
